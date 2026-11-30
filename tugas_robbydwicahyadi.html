@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio - Robby Dwi Cahyadi</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome untuk Ikon Kontak -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="portfolio-card">
+    <!-- Dekorasi Kotak Geometris Latar Belakang -->
+    <div class="bg-decor top-left">
+      <span class="sq sq-1"></span>
+      <span class="sq sq-2"></span>
+      <span class="sq sq-3"></span>
+      <span class="sq sq-4"></span>
+    </div>
+    <div class="bg-decor bottom-right">
+      <span class="sq sq-1"></span>
+      <span class="sq sq-2"></span>
+      <span class="sq sq-3"></span>
+    </div>
+
+    <!-- Header Judul -->
+    <header class="header">
+      <h1>PORTOFOLIO</h1>
+    </header>
+
+    <!-- Bagian About Me -->
+    <section class="about-section">
+      <div class="profile-column">
+        <div class="profile-wrapper">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Foto Profil Robby Dwi Cahyadi" class="profile-img">
+        </div>
+        <label class="profile-upload" for="profileInput">Pilih Foto Profil</label>
+        <input id="profileInput" class="profile-input" type="file" accept="image/*">
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <h3>HELLO!</h3>
+        <p>
+          Nama saya <strong>Robby Dwi Cahyadi</strong>, NIM <strong>2403311066</strong>, seorang mahasiswa Universitas Satya Terra Bhinneka yang memiliki minat besar untuk berkarir di dunia Desain Grafis.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bagian Skill & Tools -->
+    <section class="skills-section">
+      <div class="skills-list-box">
+        <h2>Skill & Tools</h2>
+        <div class="skills-grid">
+          <ul>
+            <li>UI Design</li>
+            <li>Typography</li>
+            <li>Videography</li>
+            <li>Streetwear</li>
+          </ul>
+          <ul>
+            <li>Poster</li>
+            <li>Banner</li>
+            <li>Daftar Menu</li>
+            <li>Undangan Digital</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Ikon Aplikasi/Tools -->
+      <div class="tools-icons">
+        <div class="tools-row">
+          <div class="tool-badge picsart" title="Picsart">P</div>
+          <div class="tool-badge canva" title="Canva">Canva</div>
+          <div class="tool-badge capcut" title="CapCut">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="white" stroke-width="2.2">
+              <path d="M4 7l16 10M20 7L4 17M4 7v3M20 7v3M4 17v-3M20 17v-3" />
+            </svg>
+          </div>
+        </div>
+        <div class="tools-row">
+          <div class="tool-badge vsco" title="VSCO">
+            <div class="vsco-ring"></div>
+          </div>
+          <div class="tool-badge lightroom" title="Adobe Lightroom">Lr</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Experience -->
+    <section class="experience-section">
+      <h2>Experience</h2>
+      <ul class="exp-list">
+        <li>
+          <span class="exp-year">(2023 - Sekarang)</span>
+          <span class="exp-desc">Ruang Edit - Kelas Editing Online, Design, Photography, Videography</span>
+        </li>
+        <li>
+          <span class="exp-year">(2023 - Sekarang)</span>
+          <span class="exp-desc">Warga Ngedit - Kelas Editing Online</span>
+        </li>
+        <li>
+          <span class="exp-year">(2023 - 2023)</span>
+          <span class="exp-desc">Aesthetic Editing - Kelas Editing Online</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Bagian Galeri Karya (Slider & Klik untuk Perbesar) -->
+    <section class="gallery-section">
+      <div class="gallery-controls">
+        <button id="prevBtn" aria-label="Geser Kiri"><i class="fas fa-chevron-left"></i></button>
+        <button id="nextBtn" aria-label="Geser Kanan"><i class="fas fa-chevron-right"></i></button>
+      </div>
+      <div class="gallery-track" id="galleryTrack">
+        <!-- Item Karya 1 -->
+        <div class="work-item" data-title="Streetwear Mockup Design">
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=400&q=80" alt="Desain Streetwear">
+          <div class="work-overlay"><span>Streetwear Design</span></div>
+        </div>
+        <!-- Item Karya 2 -->
+        <div class="work-item" data-title="Typography Poster - Life Is A Journey">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80" alt="Poster Life Is A Journey">
+          <div class="work-overlay"><span>Poster Aesthetic</span></div>
+        </div>
+        <!-- Item Karya 3 -->
+        <div class="work-item" data-title="Event Poster - Happy Anniversary">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=400&q=80" alt="Poster Anniversary">
+          <div class="work-overlay"><span>Event Poster</span></div>
+        </div>
+        <!-- Item Karya 4 -->
+        <div class="work-item" data-title="UI & Digital Menu Design">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=400&q=80" alt="UI Design">
+          <div class="work-overlay"><span>UI & Menu</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Contact -->
+    <footer class="contact-section">
+      <h2>Contact (Let's Work Together)</h2>
+      <div class="contact-grid">
+        <a href="https://wa.me/6281264242997" target="_blank" rel="noopener noreferrer" class="contact-item" data-copy="081264242997">
+          <span class="contact-icon dark"><i class="fas fa-phone-alt"></i></span>
+          <span>081264242997</span>
+        </a>
+
+        <a href="mailto:robydwicahyadi@gmail.com" class="contact-item" data-copy="robydwicahyadi@gmail.com">
+          <span class="contact-icon dark"><i class="fas fa-envelope"></i></span>
+          <span>robydwicahyadi@gmail.com</span>
+        </a>
+
+        <a href="https://www.instagram.com/rbby_16/" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <span class="contact-icon instagram"><i class="fab fa-instagram"></i></span>
+          <span>rbby_16</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Modal Lightbox untuk Preview Karya -->
+  <div id="imageModal" class="modal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImg" alt="Preview Karya">
+    <div id="modalCaption"></div>
+  </div>
+
+  <!-- Notifikasi Toast -->
+  <div id="toast" class="toast">Teks berhasil disalin!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
